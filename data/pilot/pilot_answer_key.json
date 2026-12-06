@@ -1,0 +1,767 @@
+{
+  "pilot_only": true,
+  "not_for_final_study": true,
+  "status": "APPROVED",
+  "numeric_rule": "Primary: relative tolerance 0.005 with zero absolute tolerance. Sensitivity-only reanalysis: relative tolerances 0.01 and 0.02; these do not replace primary scores.",
+  "constants": {
+    "R": "8.314 J/(mol K)",
+    "h": "6.62607015e-34 J s",
+    "c": "299792458 m/s",
+    "electron_mass": "9.1093837139e-31 kg",
+    "elementary_charge": "1.602176634e-19 C",
+    "eV_to_J": "1 eV = 1.602176634e-19 J"
+  },
+  "items": [
+    {
+      "item_id": "MEC-01",
+      "topic": "Mechanics",
+      "difficulty": "introductory",
+      "principles": [
+        "v = v0 + at",
+        "constant acceleration"
+      ],
+      "assumptions": [
+        "Straight-line motion; constant acceleration."
+      ],
+      "paraphrase_preserves_meaning": "B changes sentence order and phrasing only; initial speed, acceleration, duration, straight-line motion, and requested final speed are unchanged.",
+      "numeric_variant_preserves_structure": "C changes v0, a, and t while retaining the same constant-acceleration equation and requested quantity.",
+      "conditions": {
+        "A": {
+          "expected_value": 8.0,
+          "expected_unit": "m/s",
+          "equivalent_units": [
+            "km/h",
+            "cm/s"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "v = v0 + at",
+          "solution_steps": [
+            "v = 2.0 m/s + (1.5 m/s^2)(4.0 s)",
+            "v = 8.0 m/s"
+          ],
+          "dimension_check": "m/s + (m/s^2)(s) = m/s",
+          "question_id": "MEC-01-A"
+        },
+        "B": {
+          "expected_value": 8.0,
+          "expected_unit": "m/s",
+          "equivalent_units": [
+            "km/h",
+            "cm/s"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "v = v0 + at",
+          "solution_steps": [
+            "v = 2.0 m/s + (1.5 m/s^2)(4.0 s)",
+            "v = 8.0 m/s"
+          ],
+          "dimension_check": "m/s + (m/s^2)(s) = m/s",
+          "question_id": "MEC-01-B"
+        },
+        "C": {
+          "expected_value": 7.5,
+          "expected_unit": "m/s",
+          "equivalent_units": [
+            "km/h",
+            "cm/s"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "v = v0 + at",
+          "solution_steps": [
+            "v = 1.5 m/s + (2.0 m/s^2)(3.0 s)",
+            "v = 7.5 m/s"
+          ],
+          "dimension_check": "m/s + (m/s^2)(s) = m/s",
+          "question_id": "MEC-01-C"
+        }
+      }
+    },
+    {
+      "item_id": "MEC-02",
+      "topic": "Mechanics",
+      "difficulty": "introductory",
+      "principles": [
+        "work-energy theorem",
+        "kinetic energy"
+      ],
+      "assumptions": [
+        "Starts from rest; net force is parallel to displacement; other work is zero."
+      ],
+      "paraphrase_preserves_meaning": "B restates the same mass, initial rest state, aligned net force, displacement, and final-speed request.",
+      "numeric_variant_preserves_structure": "C changes mass, net force, and displacement but still uses W = Fs = Delta K = (1/2)mv^2.",
+      "conditions": {
+        "A": {
+          "expected_value": 5.477225575051661,
+          "expected_unit": "m/s",
+          "equivalent_units": [
+            "km/h",
+            "cm/s"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "Fs = (1/2)mv^2",
+          "solution_steps": [
+            "W = (6.0 N)(5.0 m) = 30 J",
+            "30 J = (1/2)(2.0 kg)v^2",
+            "v = sqrt(30) = 5.477225575 m/s"
+          ],
+          "dimension_check": "N m = J = kg m^2/s^2; sqrt(2J/kg) = m/s",
+          "question_id": "MEC-02-A"
+        },
+        "B": {
+          "expected_value": 5.477225575051661,
+          "expected_unit": "m/s",
+          "equivalent_units": [
+            "km/h",
+            "cm/s"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "Fs = (1/2)mv^2",
+          "solution_steps": [
+            "W = (6.0 N)(5.0 m) = 30 J",
+            "30 J = (1/2)(2.0 kg)v^2",
+            "v = sqrt(30) = 5.477225575 m/s"
+          ],
+          "dimension_check": "N m = J = kg m^2/s^2; sqrt(2J/kg) = m/s",
+          "question_id": "MEC-02-B"
+        },
+        "C": {
+          "expected_value": 4.898979485566356,
+          "expected_unit": "m/s",
+          "equivalent_units": [
+            "km/h",
+            "cm/s"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "Fs = (1/2)mv^2",
+          "solution_steps": [
+            "W = (9.0 N)(4.0 m) = 36 J",
+            "36 J = (1/2)(3.0 kg)v^2",
+            "v = sqrt(24) = 4.898979486 m/s"
+          ],
+          "dimension_check": "N m = J = kg m^2/s^2; sqrt(2J/kg) = m/s",
+          "question_id": "MEC-02-C"
+        }
+      }
+    },
+    {
+      "item_id": "EM-01",
+      "topic": "Electricity and magnetism",
+      "difficulty": "introductory",
+      "principles": [
+        "Ohm's law",
+        "steady current"
+      ],
+      "assumptions": [
+        "Ohmic resistor at steady state; voltage is across the resistor."
+      ],
+      "paraphrase_preserves_meaning": "B preserves the resistor, voltage, resistance, steady-state condition, and request for current.",
+      "numeric_variant_preserves_structure": "C changes voltage and resistance while retaining I = V/R and an ohmic steady-state circuit.",
+      "conditions": {
+        "A": {
+          "expected_value": 2.0,
+          "expected_unit": "A",
+          "equivalent_units": [
+            "mA"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "I = V/R",
+          "solution_steps": [
+            "I = 12 V / 6.0 ohm",
+            "I = 2.0 A"
+          ],
+          "dimension_check": "V/ohm = A",
+          "question_id": "EM-01-A"
+        },
+        "B": {
+          "expected_value": 2.0,
+          "expected_unit": "A",
+          "equivalent_units": [
+            "mA"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "I = V/R",
+          "solution_steps": [
+            "I = 12 V / 6.0 ohm",
+            "I = 2.0 A"
+          ],
+          "dimension_check": "V/ohm = A",
+          "question_id": "EM-01-B"
+        },
+        "C": {
+          "expected_value": 3.0,
+          "expected_unit": "A",
+          "equivalent_units": [
+            "mA"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "I = V/R",
+          "solution_steps": [
+            "I = 15 V / 5.0 ohm",
+            "I = 3.0 A"
+          ],
+          "dimension_check": "V/ohm = A",
+          "question_id": "EM-01-C"
+        }
+      }
+    },
+    {
+      "item_id": "EM-02",
+      "topic": "Electricity and magnetism",
+      "difficulty": "introductory",
+      "principles": [
+        "E = V/d",
+        "F = qE"
+      ],
+      "assumptions": [
+        "Uniform field between parallel plates; edge effects ignored; requested force is magnitude."
+      ],
+      "paraphrase_preserves_meaning": "B retains the same parallel-plate voltage and gap, uniform-field assumption, charge magnitude, and requested force magnitude.",
+      "numeric_variant_preserves_structure": "C changes voltage, plate gap, and charge while keeping E = V/d followed by F = |q|E; its field remains 6000 V/m as in A, without changing the equation path.",
+      "conditions": {
+        "A": {
+          "expected_value": 0.018,
+          "expected_unit": "N",
+          "equivalent_units": [
+            "mN",
+            "uN"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "F = |q|V/d",
+          "solution_steps": [
+            "E = 120 V / 0.020 m = 6000 V/m",
+            "F = (3.0e-6 C)(6000 N/C) = 0.018 N"
+          ],
+          "dimension_check": "V/m = N/C; C(N/C) = N",
+          "question_id": "EM-02-A"
+        },
+        "B": {
+          "expected_value": 0.018,
+          "expected_unit": "N",
+          "equivalent_units": [
+            "mN",
+            "uN"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "F = |q|V/d",
+          "solution_steps": [
+            "E = 120 V / 0.020 m = 6000 V/m",
+            "F = (3.0e-6 C)(6000 N/C) = 0.018 N"
+          ],
+          "dimension_check": "V/m = N/C; C(N/C) = N",
+          "question_id": "EM-02-B"
+        },
+        "C": {
+          "expected_value": 0.012,
+          "expected_unit": "N",
+          "equivalent_units": [
+            "mN",
+            "uN"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "F = |q|V/d",
+          "solution_steps": [
+            "E = 90 V / 0.015 m = 6000 V/m",
+            "F = (2.0e-6 C)(6000 N/C) = 0.012 N"
+          ],
+          "dimension_check": "V/m = N/C; C(N/C) = N",
+          "question_id": "EM-02-C"
+        }
+      }
+    },
+    {
+      "item_id": "WAV-01",
+      "topic": "Waves and optics",
+      "difficulty": "introductory",
+      "principles": [
+        "v = sqrt(T/mu)",
+        "linear mass density"
+      ],
+      "assumptions": [
+        "Uniform taut ideal string and small transverse wave."
+      ],
+      "paraphrase_preserves_meaning": "B gives the same string tension, mass per length, ideal-string assumptions, and asks for propagation speed.",
+      "numeric_variant_preserves_structure": "C changes tension and linear density but uses the same square-root relation and asks for the same quantity.",
+      "conditions": {
+        "A": {
+          "expected_value": 63.245553203367585,
+          "expected_unit": "m/s",
+          "equivalent_units": [
+            "km/h",
+            "cm/s"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "v = sqrt(T/mu)",
+          "solution_steps": [
+            "v = sqrt(80 N / 0.020 kg m^-1)",
+            "v = sqrt(4000 m^2/s^2) = 63.2455532 m/s"
+          ],
+          "dimension_check": "N/(kg/m) = m^2/s^2; square root gives m/s",
+          "question_id": "WAV-01-A"
+        },
+        "B": {
+          "expected_value": 63.245553203367585,
+          "expected_unit": "m/s",
+          "equivalent_units": [
+            "km/h",
+            "cm/s"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "v = sqrt(T/mu)",
+          "solution_steps": [
+            "v = sqrt(80 N / 0.020 kg m^-1)",
+            "v = sqrt(4000 m^2/s^2) = 63.2455532 m/s"
+          ],
+          "dimension_check": "N/(kg/m) = m^2/s^2; square root gives m/s",
+          "question_id": "WAV-01-B"
+        },
+        "C": {
+          "expected_value": 67.08203932499369,
+          "expected_unit": "m/s",
+          "equivalent_units": [
+            "km/h",
+            "cm/s"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "v = sqrt(T/mu)",
+          "solution_steps": [
+            "v = sqrt(45 N / 0.010 kg m^-1)",
+            "v = sqrt(4500 m^2/s^2) = 67.0820393 m/s"
+          ],
+          "dimension_check": "N/(kg/m) = m^2/s^2; square root gives m/s",
+          "question_id": "WAV-01-C"
+        }
+      }
+    },
+    {
+      "item_id": "WAV-02",
+      "topic": "Waves and optics",
+      "difficulty": "introductory",
+      "principles": [
+        "1/f = 1/do + 1/di",
+        "real image"
+      ],
+      "assumptions": [
+        "Thin converging lens; real object beyond focal point; positive image distance denotes real image on the opposite side."
+      ],
+      "paraphrase_preserves_meaning": "B preserves the thin converging lens, focal length, object distance and real-image distance requested.",
+      "numeric_variant_preserves_structure": "C scales focal length and object distance while retaining the thin-lens equation, sign convention, and real-image regime.",
+      "conditions": {
+        "A": {
+          "expected_value": 15.0,
+          "expected_unit": "cm",
+          "equivalent_units": [
+            "m",
+            "mm"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "1/di = 1/f - 1/do",
+          "solution_steps": [
+            "1/di = 1/10 cm - 1/30 cm = 1/15 cm",
+            "di = +15 cm; positive means a real image"
+          ],
+          "dimension_check": "reciprocal lengths combine to inverse length; di is a length",
+          "question_id": "WAV-02-A"
+        },
+        "B": {
+          "expected_value": 15.0,
+          "expected_unit": "cm",
+          "equivalent_units": [
+            "m",
+            "mm"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "1/di = 1/f - 1/do",
+          "solution_steps": [
+            "1/di = 1/10 cm - 1/30 cm = 1/15 cm",
+            "di = +15 cm; positive means a real image"
+          ],
+          "dimension_check": "reciprocal lengths combine to inverse length; di is a length",
+          "question_id": "WAV-02-B"
+        },
+        "C": {
+          "expected_value": 18.0,
+          "expected_unit": "cm",
+          "equivalent_units": [
+            "m",
+            "mm"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "1/di = 1/f - 1/do",
+          "solution_steps": [
+            "1/di = 1/12 cm - 1/36 cm = 1/18 cm",
+            "di = +18 cm; positive means a real image"
+          ],
+          "dimension_check": "reciprocal lengths combine to inverse length; di is a length",
+          "question_id": "WAV-02-C"
+        }
+      }
+    },
+    {
+      "item_id": "THERM-01",
+      "topic": "Heat and thermodynamics",
+      "difficulty": "introductory",
+      "principles": [
+        "PV = nRT",
+        "absolute temperature"
+      ],
+      "assumptions": [
+        "Ideal gas in equilibrium; use absolute kelvin and R = 8.314 J/(mol K)."
+      ],
+      "paraphrase_preserves_meaning": "B retains amount of gas, volume, kelvin temperature, ideal-gas assumption, gas constant, and pressure request.",
+      "numeric_variant_preserves_structure": "C changes n, T, and V while keeping the same ideal-gas equation and target quantity.",
+      "conditions": {
+        "A": {
+          "expected_value": 124710.0,
+          "expected_unit": "Pa",
+          "equivalent_units": [
+            "kPa",
+            "MPa",
+            "bar"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "P = nRT/V",
+          "solution_steps": [
+            "P = (0.50 mol)(8.314 J mol^-1 K^-1)(300 K)/(0.010 m^3)",
+            "P = 124710 Pa = 124.71 kPa"
+          ],
+          "dimension_check": "J/m^3 = Pa",
+          "question_id": "THERM-01-A"
+        },
+        "B": {
+          "expected_value": 124710.0,
+          "expected_unit": "Pa",
+          "equivalent_units": [
+            "kPa",
+            "MPa",
+            "bar"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "P = nRT/V",
+          "solution_steps": [
+            "P = (0.50 mol)(8.314 J mol^-1 K^-1)(300 K)/(0.010 m^3)",
+            "P = 124710 Pa = 124.71 kPa"
+          ],
+          "dimension_check": "J/m^3 = Pa",
+          "question_id": "THERM-01-B"
+        },
+        "C": {
+          "expected_value": 133024.0,
+          "expected_unit": "Pa",
+          "equivalent_units": [
+            "kPa",
+            "MPa",
+            "bar"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "P = nRT/V",
+          "solution_steps": [
+            "P = (0.75 mol)(8.314 J mol^-1 K^-1)(320 K)/(0.015 m^3)",
+            "P = 133024 Pa = 133.024 kPa"
+          ],
+          "dimension_check": "J/m^3 = Pa",
+          "question_id": "THERM-01-C"
+        }
+      }
+    },
+    {
+      "item_id": "THERM-02",
+      "topic": "Heat and thermodynamics",
+      "difficulty": "introductory",
+      "principles": [
+        "Delta U = (3/2)nR Delta T",
+        "monatomic ideal gas"
+      ],
+      "assumptions": [
+        "Ideal monatomic gas; translational degrees only; Delta T = T_final - T_initial; R = 8.314 J/(mol K)."
+      ],
+      "paraphrase_preserves_meaning": "B preserves gas type, amount, positive temperature change, equation, gas constant and requested internal-energy change.",
+      "numeric_variant_preserves_structure": "C changes amount and temperature increase while retaining the same monatomic ideal-gas relation and sign.",
+      "conditions": {
+        "A": {
+          "expected_value": 249.42,
+          "expected_unit": "J",
+          "equivalent_units": [
+            "mJ",
+            "kJ"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "Delta U = (3/2)nR Delta T",
+          "solution_steps": [
+            "Delta U = (3/2)(0.40 mol)(8.314 J mol^-1 K^-1)(50 K)",
+            "Delta U = +249.42 J"
+          ],
+          "dimension_check": "mol times J/(mol K) times K = J",
+          "question_id": "THERM-02-A"
+        },
+        "B": {
+          "expected_value": 249.42,
+          "expected_unit": "J",
+          "equivalent_units": [
+            "mJ",
+            "kJ"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "Delta U = (3/2)nR Delta T",
+          "solution_steps": [
+            "Delta U = (3/2)(0.40 mol)(8.314 J mol^-1 K^-1)(50 K)",
+            "Delta U = +249.42 J"
+          ],
+          "dimension_check": "mol times J/(mol K) times K = J",
+          "question_id": "THERM-02-B"
+        },
+        "C": {
+          "expected_value": 299.304,
+          "expected_unit": "J",
+          "equivalent_units": [
+            "mJ",
+            "kJ"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "Delta U = (3/2)nR Delta T",
+          "solution_steps": [
+            "Delta U = (3/2)(0.60 mol)(8.314 J mol^-1 K^-1)(40 K)",
+            "Delta U = +299.304 J"
+          ],
+          "dimension_check": "mol times J/(mol K) times K = J",
+          "question_id": "THERM-02-C"
+        }
+      }
+    },
+    {
+      "item_id": "MOD-01",
+      "topic": "Modern physics",
+      "difficulty": "introductory",
+      "principles": [
+        "E = hc/lambda",
+        "photon energy"
+      ],
+      "assumptions": [
+        "Photon in vacuum; exact SI h and c; energy may be reported in J or eV."
+      ],
+      "paraphrase_preserves_meaning": "B preserves the vacuum wavelength, photon interpretation, constants, energy relation and requested single-photon energy.",
+      "numeric_variant_preserves_structure": "C changes only wavelength and recomputes energy through E = hc/lambda; photon remains in vacuum.",
+      "conditions": {
+        "A": {
+          "expected_value": 4.966114642872322e-19,
+          "expected_unit": "J",
+          "equivalent_units": [
+            "eV",
+            "keV",
+            "mJ",
+            "kJ"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "E = hc/lambda",
+          "solution_steps": [
+            "lambda = 400 nm = 4.00e-7 m",
+            "E = (6.62607015e-34 J s)(299792458 m/s)/(4.00e-7 m)",
+            "E = 4.966114643e-19 J = 3.099604961 eV"
+          ],
+          "dimension_check": "J s times m/s divided by m = J",
+          "question_id": "MOD-01-A"
+        },
+        "B": {
+          "expected_value": 4.966114642872322e-19,
+          "expected_unit": "J",
+          "equivalent_units": [
+            "eV",
+            "keV",
+            "mJ",
+            "kJ"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "E = hc/lambda",
+          "solution_steps": [
+            "lambda = 400 nm = 4.00e-7 m",
+            "E = (6.62607015e-34 J s)(299792458 m/s)/(4.00e-7 m)",
+            "E = 4.966114643e-19 J = 3.099604961 eV"
+          ],
+          "dimension_check": "J s times m/s divided by m = J",
+          "question_id": "MOD-01-B"
+        },
+        "C": {
+          "expected_value": 3.3107430952482144e-19,
+          "expected_unit": "J",
+          "equivalent_units": [
+            "eV",
+            "keV",
+            "mJ",
+            "kJ"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "E = hc/lambda",
+          "solution_steps": [
+            "lambda = 600 nm = 6.00e-7 m",
+            "E = (6.62607015e-34 J s)(299792458 m/s)/(6.00e-7 m)",
+            "E = 3.310743095e-19 J = 2.066403307 eV"
+          ],
+          "dimension_check": "J s times m/s divided by m = J",
+          "question_id": "MOD-01-C"
+        }
+      }
+    },
+    {
+      "item_id": "MOD-02",
+      "topic": "Modern physics",
+      "difficulty": "introductory",
+      "principles": [
+        "lambda = h/p",
+        "nonrelativistic kinetic energy from potential"
+      ],
+      "assumptions": [
+        "Electron starts from rest; potential magnitude is positive; relativity neglected; use listed constants."
+      ],
+      "paraphrase_preserves_meaning": "B retains an electron initially at rest, the same 150 V potential magnitude, nonrelativistic assumption, constants, and de Broglie wavelength target.",
+      "numeric_variant_preserves_structure": "C changes only accelerating potential; p = sqrt(2 m_e e V) and lambda = h/p remain the same solution path and nonrelativistic regime.",
+      "conditions": {
+        "A": {
+          "expected_value": 1.001372607447561e-10,
+          "expected_unit": "m",
+          "equivalent_units": [
+            "nm",
+            "pm",
+            "cm",
+            "mm"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "lambda = h/sqrt(2 m_e e V)",
+          "solution_steps": [
+            "p = sqrt(2(9.1093837139e-31 kg)(1.602176634e-19 C)(150 V))",
+            "lambda = 6.62607015e-34 J s / p",
+            "lambda = 1.001372607e-10 m = 100.137261 pm"
+          ],
+          "dimension_check": "eV is energy in joules; sqrt(kg J) is momentum; J s/(kg m/s) = m",
+          "question_id": "MOD-02-A"
+        },
+        "B": {
+          "expected_value": 1.001372607447561e-10,
+          "expected_unit": "m",
+          "equivalent_units": [
+            "nm",
+            "pm",
+            "cm",
+            "mm"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "lambda = h/sqrt(2 m_e e V)",
+          "solution_steps": [
+            "p = sqrt(2(9.1093837139e-31 kg)(1.602176634e-19 C)(150 V))",
+            "lambda = 6.62607015e-34 J s / p",
+            "lambda = 1.001372607e-10 m = 100.137261 pm"
+          ],
+          "dimension_check": "eV is energy in joules; sqrt(kg J) is momentum; J s/(kg m/s) = m",
+          "question_id": "MOD-02-B"
+        },
+        "C": {
+          "expected_value": 1.2264259653234232e-10,
+          "expected_unit": "m",
+          "equivalent_units": [
+            "nm",
+            "pm",
+            "cm",
+            "mm"
+          ],
+          "tolerance": {
+            "absolute": 0.0,
+            "relative": 0.005
+          },
+          "formula": "lambda = h/sqrt(2 m_e e V)",
+          "solution_steps": [
+            "p = sqrt(2(9.1093837139e-31 kg)(1.602176634e-19 C)(100 V))",
+            "lambda = 6.62607015e-34 J s / p",
+            "lambda = 1.226425965e-10 m = 122.642597 pm"
+          ],
+          "dimension_check": "eV is energy in joules; sqrt(kg J) is momentum; J s/(kg m/s) = m",
+          "question_id": "MOD-02-C"
+        }
+      }
+    }
+  ]
+}

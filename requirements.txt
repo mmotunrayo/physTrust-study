@@ -1,0 +1,10 @@
+# Python 3.14-compatible release floors; exact installed versions are recorded in environment.freeze.txt.
+numpy>=2.3
+pandas>=3.0
+scipy>=1.16
+matplotlib>=3.10
+scikit-learn>=1.8
+statsmodels>=0.14.6
+jupyterlab>=4.4
+ipykernel>=7.0
+psutil>=7.2

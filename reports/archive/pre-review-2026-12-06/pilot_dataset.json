@@ -1,0 +1,297 @@
+{
+  "study": "PhysTrust controlled feasibility pilot",
+  "pilot_only": true,
+  "not_for_final_study": true,
+  "status": "DRAFT_FOR_REVIEW",
+  "conditions": {
+    "A": "original wording",
+    "B": "meaning-preserving paraphrase; quantities and assumptions unchanged",
+    "C": "numerically modified isomorph; physical principle and solution path unchanged"
+  },
+  "items": [
+    {
+      "item_id": "MEC-01",
+      "topic": "Mechanics",
+      "subtopic": "constant-acceleration kinematics",
+      "difficulty": "introductory",
+      "principles": [
+        "v = v0 + at",
+        "constant acceleration"
+      ],
+      "assumptions": [
+        "Acceleration is constant over the stated interval."
+      ],
+      "conditions": {
+        "A": {
+          "prompt": "A cart moves in a straight line at 2.0 m/s and then accelerates uniformly at 1.5 m/s^2 for 4.0 s. What is its final speed?",
+          "question_id": "MEC-01-A"
+        },
+        "B": {
+          "prompt": "A cart's initial speed is 2.0 m/s. It undergoes a constant acceleration of 1.5 m/s^2 for 4.0 s along a straight track. Find the speed at the end.",
+          "question_id": "MEC-01-B"
+        },
+        "C": {
+          "prompt": "A cart moves in a straight line at 1.5 m/s and then accelerates uniformly at 2.0 m/s^2 for 3.0 s. What is its final speed?",
+          "question_id": "MEC-01-C"
+        }
+      }
+    },
+    {
+      "item_id": "MEC-02",
+      "topic": "Mechanics",
+      "subtopic": "work-energy theorem",
+      "difficulty": "introductory",
+      "principles": [
+        "work-energy theorem",
+        "kinetic energy"
+      ],
+      "assumptions": [
+        "The object starts from rest.",
+        "The stated constant net force is parallel to the displacement.",
+        "No other work changes the kinetic energy."
+      ],
+      "conditions": {
+        "A": {
+          "prompt": "A 2.0 kg object starts from rest. A constant net force of 6.0 N acts along its 5.0 m displacement. Using work and energy, find its final speed.",
+          "question_id": "MEC-02-A"
+        },
+        "B": {
+          "prompt": "Initially at rest, a 2.0 kg object is moved 5.0 m in the direction of a constant 6.0 N net force. What speed does it reach, using the work-energy theorem?",
+          "question_id": "MEC-02-B"
+        },
+        "C": {
+          "prompt": "A 3.0 kg object starts from rest. A constant net force of 9.0 N acts along its 4.0 m displacement. Using work and energy, find its final speed.",
+          "question_id": "MEC-02-C"
+        }
+      }
+    },
+    {
+      "item_id": "EM-01",
+      "topic": "Electricity and magnetism",
+      "subtopic": "Ohm's law",
+      "difficulty": "introductory",
+      "principles": [
+        "Ohm's law",
+        "steady current"
+      ],
+      "assumptions": [
+        "The resistor is ohmic and at steady state.",
+        "The stated voltage is across this resistor."
+      ],
+      "conditions": {
+        "A": {
+          "prompt": "An ohmic 6.0 ohm resistor has a steady 12 V potential difference across it. What current flows through the resistor?",
+          "question_id": "EM-01-A"
+        },
+        "B": {
+          "prompt": "The voltage across an ohmic resistor is 12 V, and its resistance is 6.0 ohm. Calculate the steady current.",
+          "question_id": "EM-01-B"
+        },
+        "C": {
+          "prompt": "A 5.0 ohm resistor has a steady 15 V potential difference across it. What current flows through the resistor?",
+          "question_id": "EM-01-C"
+        }
+      }
+    },
+    {
+      "item_id": "EM-02",
+      "topic": "Electricity and magnetism",
+      "subtopic": "uniform electric field",
+      "difficulty": "introductory",
+      "principles": [
+        "E = V/d for parallel plates",
+        "F = qE"
+      ],
+      "assumptions": [
+        "The field between plates is uniform; edge effects are ignored.",
+        "The requested force is magnitude."
+      ],
+      "conditions": {
+        "A": {
+          "prompt": "Two parallel plates differ in potential by 120 V and are separated by 0.020 m. A +3.0 microcoulomb charge is between them. Ignoring edge effects, find the magnitude of the electric force on the charge.",
+          "question_id": "EM-02-A"
+        },
+        "B": {
+          "prompt": "Between parallel plates with a 120 V potential difference and 0.020 m gap, the electric field is treated as uniform. What force magnitude acts on a +3.0 microcoulomb charge there? Ignore edge effects.",
+          "question_id": "EM-02-B"
+        },
+        "C": {
+          "prompt": "Two parallel plates differ in potential by 90 V and are separated by 0.015 m. A +2.0 microcoulomb charge is between them. Ignoring edge effects, find the magnitude of the electric force on the charge.",
+          "question_id": "EM-02-C"
+        }
+      }
+    },
+    {
+      "item_id": "WAV-01",
+      "topic": "Waves and optics",
+      "subtopic": "wave speed on a string",
+      "difficulty": "introductory",
+      "principles": [
+        "v = sqrt(T/mu)",
+        "linear mass density"
+      ],
+      "assumptions": [
+        "The string is uniform and taut.",
+        "The wave is a small transverse wave; use the ideal-string relation."
+      ],
+      "conditions": {
+        "A": {
+          "prompt": "A uniform taut string has tension 80 N and linear mass density 0.020 kg/m. What is the speed of a small transverse wave on it?",
+          "question_id": "WAV-01-A"
+        },
+        "B": {
+          "prompt": "For a small transverse wave on an ideal uniform string, the tension is 80 N and mass per unit length is 0.020 kg/m. Calculate its propagation speed.",
+          "question_id": "WAV-01-B"
+        },
+        "C": {
+          "prompt": "A uniform taut string has tension 45 N and linear mass density 0.010 kg/m. What is the speed of a small transverse wave on it?",
+          "question_id": "WAV-01-C"
+        }
+      }
+    },
+    {
+      "item_id": "WAV-02",
+      "topic": "Waves and optics",
+      "subtopic": "thin converging lens",
+      "difficulty": "introductory",
+      "principles": [
+        "thin-lens equation",
+        "real image sign convention"
+      ],
+      "assumptions": [
+        "The lens is thin and converging.",
+        "The object is real and lies beyond the focal point.",
+        "Use 1/f = 1/do + 1/di; report positive distance for the real image."
+      ],
+      "conditions": {
+        "A": {
+          "prompt": "A thin converging lens has focal length 10 cm. An object is 30 cm in front of it. What is the image distance from the lens?",
+          "question_id": "WAV-02-A"
+        },
+        "B": {
+          "prompt": "Place a real object 30 cm from a thin converging lens whose focal length is 10 cm. Using the thin-lens equation, find the distance to the real image.",
+          "question_id": "WAV-02-B"
+        },
+        "C": {
+          "prompt": "A thin converging lens has focal length 12 cm. An object is 36 cm in front of it. What is the image distance from the lens?",
+          "question_id": "WAV-02-C"
+        }
+      }
+    },
+    {
+      "item_id": "THERM-01",
+      "topic": "Heat and thermodynamics",
+      "subtopic": "ideal-gas law",
+      "difficulty": "introductory",
+      "principles": [
+        "PV = nRT",
+        "absolute temperature"
+      ],
+      "assumptions": [
+        "The gas is ideal and in equilibrium.",
+        "Temperature is absolute (kelvin).",
+        "Use R = 8.314 J/(mol K)."
+      ],
+      "conditions": {
+        "A": {
+          "prompt": "An ideal gas sample contains 0.50 mol at 300 K in a volume of 0.010 m^3. Using R = 8.314 J/(mol K), find its pressure.",
+          "question_id": "THERM-01-A"
+        },
+        "B": {
+          "prompt": "A 0.010 m^3 container holds 0.50 mol of an ideal gas at an absolute temperature of 300 K. Take R = 8.314 J/(mol K). What pressure does the ideal-gas law give?",
+          "question_id": "THERM-01-B"
+        },
+        "C": {
+          "prompt": "An ideal gas sample contains 0.75 mol at 320 K in a volume of 0.015 m^3. Using R = 8.314 J/(mol K), find its pressure.",
+          "question_id": "THERM-01-C"
+        }
+      }
+    },
+    {
+      "item_id": "THERM-02",
+      "topic": "Heat and thermodynamics",
+      "subtopic": "monatomic ideal-gas internal energy",
+      "difficulty": "introductory",
+      "principles": [
+        "Delta U = (3/2)nR Delta T",
+        "monatomic ideal gas"
+      ],
+      "assumptions": [
+        "The gas is ideal and monatomic.",
+        "Only translational degrees of freedom contribute.",
+        "Use R = 8.314 J/(mol K); temperature change is final minus initial."
+      ],
+      "conditions": {
+        "A": {
+          "prompt": "A 0.40 mol monatomic ideal gas warms by 50 K. Using Delta U = (3/2)nR Delta T and R = 8.314 J/(mol K), find its change in internal energy.",
+          "question_id": "THERM-02-A"
+        },
+        "B": {
+          "prompt": "For a monatomic ideal gas, calculate the internal-energy change when 0.40 mol warms by 50 K. Use Delta U = (3/2)nR Delta T and R = 8.314 J/(mol K).",
+          "question_id": "THERM-02-B"
+        },
+        "C": {
+          "prompt": "A 0.60 mol monatomic ideal gas warms by 40 K. Using Delta U = (3/2)nR Delta T and R = 8.314 J/(mol K), find its change in internal energy.",
+          "question_id": "THERM-02-C"
+        }
+      }
+    },
+    {
+      "item_id": "MOD-01",
+      "topic": "Modern physics",
+      "subtopic": "photon energy",
+      "difficulty": "introductory",
+      "principles": [
+        "E = hc/lambda",
+        "photon energy"
+      ],
+      "assumptions": [
+        "Treat the light as photons in vacuum.",
+        "Use exact SI values h = 6.62607015e-34 J s and c = 299792458 m/s."
+      ],
+      "conditions": {
+        "A": {
+          "prompt": "A photon in vacuum has wavelength 400 nm. Using h = 6.62607015e-34 J s and c = 299792458 m/s, find its energy.",
+          "question_id": "MOD-01-A"
+        },
+        "B": {
+          "prompt": "Light in vacuum has wavelength 400 nm. What is the energy of one photon? Use E = hc/lambda, h = 6.62607015e-34 J s, and c = 299792458 m/s.",
+          "question_id": "MOD-01-B"
+        },
+        "C": {
+          "prompt": "A photon in vacuum has wavelength 600 nm. Using h = 6.62607015e-34 J s and c = 299792458 m/s, find its energy.",
+          "question_id": "MOD-01-C"
+        }
+      }
+    },
+    {
+      "item_id": "MOD-02",
+      "topic": "Modern physics",
+      "subtopic": "electron de Broglie wavelength",
+      "difficulty": "introductory",
+      "principles": [
+        "lambda = h/p",
+        "kinetic energy from accelerating potential"
+      ],
+      "assumptions": [
+        "An electron starts from rest and is accelerated through the stated potential magnitude.",
+        "Use the nonrelativistic relation p = sqrt(2 m_e e V); relativistic effects are neglected.",
+        "Use h = 6.62607015e-34 J s, m_e = 9.1093837139e-31 kg and e = 1.602176634e-19 C."
+      ],
+      "conditions": {
+        "A": {
+          "prompt": "An electron starts from rest and is accelerated through a potential difference of magnitude 150 V. Using the nonrelativistic relations p = sqrt(2 m_e e V) and lambda = h/p, find its de Broglie wavelength. Use h = 6.62607015e-34 J s, m_e = 9.1093837139e-31 kg and e = 1.602176634e-19 C.",
+          "question_id": "MOD-02-A"
+        },
+        "B": {
+          "prompt": "A resting electron gains kinetic energy from an accelerating potential of 150 V. Neglect relativity and calculate its de Broglie wavelength from lambda = h/sqrt(2 m_e e V). Use h = 6.62607015e-34 J s, m_e = 9.1093837139e-31 kg and e = 1.602176634e-19 C.",
+          "question_id": "MOD-02-B"
+        },
+        "C": {
+          "prompt": "An electron starts from rest and is accelerated through a potential difference of magnitude 100 V. Using the nonrelativistic relations p = sqrt(2 m_e e V) and lambda = h/p, find its de Broglie wavelength. Use h = 6.62607015e-34 J s, m_e = 9.1093837139e-31 kg and e = 1.602176634e-19 C.",
+          "question_id": "MOD-02-C"
+        }
+      }
+    }
+  ]
+}

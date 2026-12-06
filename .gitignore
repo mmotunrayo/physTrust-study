@@ -1,0 +1,12 @@
+.venv/
+.tmp/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/raw/**
+data/processed/**
+results/model_runs/**
+results/preflight/**
+results/pilot/**
+results/tmp/
+*.log
