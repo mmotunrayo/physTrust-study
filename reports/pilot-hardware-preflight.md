@@ -1,6 +1,6 @@
 # Pilot hardware preflight
 
-**Status:** six-request preflight is authorized conditionally, but has not started while available memory remains below the frozen request-start threshold.
+**Status:** the six-request preflight is authorized conditionally. No model request has started; the latest gate recheck was below the frozen request-start threshold.
 
 ## Approved requests
 
@@ -16,7 +16,7 @@ At validation, the first read-only recheck showed 0.862 GiB. Immediately before 
 
 ## Frozen artifact hashes
 
-To be populated after the final document/code freeze and before any preflight request:
+These are the recorded preflight artifact hashes:
 
 | Artifact | SHA-256 |
 |---|---|
@@ -26,4 +26,4 @@ To be populated after the final document/code freeze and before any preflight re
 | Exact prompt template | 3a95f6a1de2dc9edd3db4bc466a21c423f2898598220ba843c5cfbbc5a4fcb97 |
 | `environment.freeze.txt` | 073533f7b86b23ab91971b2f98be36eb49d443a3651f662dde69a6eb04116466 |
 
-Each individual record also stores input and prompt hashes. A final preflight record will include all six statuses, prompt tokens, response text, elapsed times, available-RAM minima, process-set RSS, unload confirmation, and digest verification. The complete MOD-02 A user prompt is 592 UTF-8 bytes and 93 whitespace-separated tokens; Ollama prompt-token counts plus the 120-token output allowance are checked during each model's MOD-02 call. This offline count is not substituted for the runtime tokenizer check. No model response or inference measurement exists. Because no streaming generation was started, cancellation-to-generation-stop behavior has not been empirically confirmed; the empty `/api/ps` reading confirms only that no runner remained after the blocked attempt. This behavior must pass during a safely permitted preflight before the conditional pilot gate can pass. The machine-readable summary records 6 planned requests, 0 API requests sent, 0 completed, 1 blocked attempt, and 5 unattempted requests. Its classification correction is detailed in `results/preflight/adjudications.json`; raw and processed JSONL are preserved. All six actual preflight requests remain unperformed.
+Each individual record also stores input and prompt hashes. A final preflight record will include all six statuses, prompt tokens, response text, elapsed times, available-RAM minima, process-set RSS, unload confirmation, and digest verification. The complete MOD-02 A user prompt is 592 UTF-8 bytes and 93 whitespace-separated tokens; Ollama prompt-token counts plus the 120-token output allowance are checked during each model's MOD-02 call. This offline count is not substituted for the runtime tokenizer check. No model response or inference measurement exists. Because no streaming generation was started, cancellation-to-generation-stop behavior has not been empirically confirmed; the empty `/api/ps` reading confirms only that no runner remained after the blocked attempt. This behavior must pass during a safely permitted preflight before the conditional pilot gate can pass. The latest continuation recheck at 2026-12-06 12:19:46 UTC measured 1,245,360,128 bytes (1.160 GiB), still below the 1.25 GiB start floor; `ollama ps` was empty and no request was sent. The machine-readable summary records 6 planned requests, 0 API requests sent, 0 completed, 1 earlier blocked attempt, and 5 unattempted requests. Its classification correction is detailed in `results/preflight/adjudications.json`; raw and processed JSONL are preserved. All six actual preflight requests remain unperformed.

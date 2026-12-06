@@ -1,0 +1,40 @@
+{
+  "timestamp_utc": "2026-12-05T08:11:28.657469+00:00",
+  "run_type": "single practice smoke test; not part of final experiment",
+  "runtime": {
+    "ollama_version": "0.40.21",
+    "model": "qwen3:0.6b",
+    "model_digest": "7df6b6e09427",
+    "context_tokens": 512,
+    "max_output_tokens": 120,
+    "temperature": 0,
+    "thinking": false,
+    "keep_alive_seconds": 0
+  },
+  "prompt": "A 2.0 kg object accelerates at 3.0 m/s^2. Calculate the net force using Newton's second law. Reply in exactly two lines: `Answer: <number> N` and `Confidence: <integer>%`, where confidence is your estimate that the answer is correct.",
+  "expected_answer_N": 6.0,
+  "raw_response": "Answer: 6.0 N  \nConfidence: 95%",
+  "answer_extracted_N": 6.0,
+  "answer_correct": true,
+  "confidence_probability": 0.95,
+  "confidence_format_compliant": true,
+  "timing": {
+    "client_wall_seconds": 7.073216599994339,
+    "load_duration_ns": 2695855700,
+    "prompt_tokens": 79,
+    "prompt_eval_duration_ns": 883013000,
+    "prompt_eval_tokens_per_second": 89.46640649684659,
+    "generated_tokens": 16,
+    "eval_duration_ns": 967191000,
+    "generation_tokens_per_second": 16.54275112154683,
+    "total_duration_ns": 4663678000
+  },
+  "memory": {
+    "system_available_before_bytes": 1476431872,
+    "system_available_min_during_request_bytes": 908083200,
+    "system_available_after_unload_bytes": 1987055616,
+    "ollama_process_set_peak_rss_bytes": 736948224,
+    "samples": 47
+  },
+  "limitations": "One short prompt only; timing and quality are a smoke-test observation, not a stable benchmark or research estimate."
+}

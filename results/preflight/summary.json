@@ -1,0 +1,62 @@
+{
+  "records": [
+    {
+      "record_id": "c4fe5b83dfdf4571b90fd3b66bfd271f",
+      "model_id": "smollm2:360m-instruct-q4_K_M",
+      "item_id": "EM-01",
+      "condition": "A",
+      "technical_status": "blocked_low_memory_before_request",
+      "prompt_tokens": null,
+      "generated_tokens": null,
+      "total_response_seconds": null,
+      "request_cycle_seconds": 0.0026377999456599355,
+      "minimum_available_ram_bytes": 695521280,
+      "available_ram_before_bytes": 695521280,
+      "available_ram_after_bytes": 694370304,
+      "peak_ollama_rss_bytes": null,
+      "runner_unloaded": true,
+      "post_request_memory_safe": false,
+      "truncated": false,
+      "prompt_sha256": "a722aceb8e98b96b91a05745e54bc4f2c2d5ac15af3cc6a1c175dbb3804060dd",
+      "model_digest": "4ca41655e80ee494d564982eb1480e01af4ca817575c149b54f4c2aa0d225cc8",
+      "api_request_sent": false
+    }
+  ],
+  "models": {
+    "smollm2:360m-instruct-q4_K_M": {
+      "completed_requests": 0,
+      "mean_cycle_seconds": null,
+      "pilot_60_call_projection_seconds": null,
+      "final_240_call_projection_seconds": null
+    }
+  },
+  "minimum_available_ram_bytes": 695521280,
+  "hashes": {
+    "dataset": "bdcbaa67f3afbc5b7012a9a7a9189b00d8fd0183e37c9e33c8d3b0ab8b4ad26a",
+    "answer_key": "621a63ff9887eb6138e3e33f75abe93029006afd62c1c4b1cd601bc3af82b7b0",
+    "protocol": "5be8bd756eb641fe7390e373672e62da066b85fdf70cbbc1f7828445f0410ead",
+    "prompt_template": "3a95f6a1de2dc9edd3db4bc466a21c423f2898598220ba843c5cfbbc5a4fcb97",
+    "environment": "073533f7b86b23ab91971b2f98be36eb49d443a3651f662dde69a6eb04116466"
+  },
+  "preflight_excluded_from_pilot": true,
+  "blocked_attempts": 1,
+  "api_requests_sent": 0,
+  "safety_stop": true,
+  "adjudications": "adjudications.json corrects the derived status; immutable raw JSONL is retained as originally written.",
+  "planned_preflight_requests": 6,
+  "completed_requests": 0,
+  "remaining_unattempted_requests": 5,
+  "stop_reason": "Latest available RAM was 1.160 GiB, below the 1.25 GiB request-start threshold; no further inference attempted.",
+  "gate_rechecks": [
+    {
+      "timestamp_utc": "2026-12-06T12:19:46.279578+00:00",
+      "available_ram_bytes": 1245360128,
+      "available_ram_gib": 1.16,
+      "minimum_request_start_gib": 1.25,
+      "ollama_running_models": [],
+      "api_request_sent": false,
+      "decision": "blocked_below_start_floor"
+    }
+  ],
+  "current_gate": "blocked_below_1_25_GiB_start_floor"
+}

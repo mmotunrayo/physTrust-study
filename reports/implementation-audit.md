@@ -6,7 +6,7 @@
 ## Corrections made
 
 1. Audited all 30 conditions and corrected the listed A/B mismatches. The complete exact before/after wording log and all ten item reviews are in `pilot-dataset-validation.md`.
-2. Froze the concise final-answer-only prompt and added ?Give at least three significant figures where appropriate.? This pilot measures final-answer correctness, expressed confidence, response-format compliance, wording robustness, numerical-variation robustness, and computational feasibility. It does not assess derivation quality or internal reasoning.
+2. Froze the concise final-answer-only prompt and added `Give at least three significant figures where appropriate.` This pilot measures final-answer correctness, expressed confidence, response-format compliance, wording robustness, numerical-variation robustness, and computational feasibility. It does not assess derivation quality or internal reasoning.
 3. Kept 0.5% relative tolerance as primary and added 1% and 2% sensitivity-only outcomes. Tolerance does not depend on model outputs.
 4. Separated integer-only primary confidence from decimal-percentage secondary confidence. Decimal percentages remain format violations. Conflicting, unclear, missing, or prose-only confidence is not inferred.
 5. Expanded the hardware preflight from four to six requests: A for EM-01, MEC-02, MOD-02 for each model.
@@ -49,4 +49,4 @@ The installed runtime/model pair is local and small; one sample per cell does no
 
 ## Current collection gate
 
-At preflight entry, the preceding RAM snapshot was 0.672 GiB; the runner measured 695,521,280 bytes (0.648 GiB) before the blocked attempt and 694,370,304 bytes (0.646 GiB) after, below both floors. One EM-01 A attempt was recorded as blocked; zero `/api/chat` requests were sent. Ollama `/api/ps` was empty. The follow-up read measured 0.646 GiB. The original raw JSONL is unchanged; `results/preflight/adjudications.json` corrects a derived status overwritten by the earlier post-check code. Stream cancellation during live inference remains unverified, so the conditional pilot gate did not pass.
+At preflight entry, the preceding RAM snapshot was 0.672 GiB; the runner measured 695,521,280 bytes (0.648 GiB) before the blocked attempt and 694,370,304 bytes (0.646 GiB) after, below both floors. One EM-01 A attempt was recorded as blocked; zero `/api/chat` requests were sent. Ollama `/api/ps` was empty. The first prior-session follow-up read measured 0.646 GiB. On continuation, a check during validation measured 0.887 GiB and a fresh post-test recheck measured 1.160 GiB, still below the 1.25 GiB start floor. No further inference request was sent. The original raw JSONL is unchanged; `results/preflight/adjudications.json` corrects a derived status overwritten by the earlier post-check code. Stream cancellation during live inference remains unverified, so the conditional pilot gate did not pass.

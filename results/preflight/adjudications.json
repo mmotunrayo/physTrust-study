@@ -1,0 +1,15 @@
+[
+  {
+    "record_id": "c4fe5b83dfdf4571b90fd3b66bfd271f",
+    "preflight_item": "EM-01 A",
+    "model_id": "smollm2:360m-instruct-q4_K_M",
+    "resolved_status": "blocked_low_memory_before_request",
+    "api_request_sent": false,
+    "reason": "Available RAM was below the 1.25 GiB start floor (695,521,280 bytes) and remained below the 0.75 GiB stop floor after the pre-request check (694,370,304 bytes). The runner overwrote the blocked status while applying its post-check; raw records are preserved unchanged and this derived classification corrects that status without changing any response or measurement.",
+    "runner_unloaded": true,
+    "safety_stop": true,
+    "implementation_sha256_at_blocked_attempt": "b1cb1d55fa970cd910906649adb4fa6b3485b94e177993cd7f04e4561d52f15c",
+    "implementation_sha256_after_correction": "50524169e49b53adf001ac95927560ff2fee9f3565150272a92a28f2d428983f",
+    "code_corrections": "Preserve blocked_low_memory_before_request as the causal status through post-checks; require exactly two response lines so blank lines violate format compliance."
+  }
+]

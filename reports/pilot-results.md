@@ -1,6 +1,6 @@
 # Pilot results
 
-**Status: no pilot responses collected as of the latest implementation review.** The conditional pilot has a mandatory six-request preflight. The preceding snapshot read 0.672 GiB; at preflight entry the runner measured 0.648 GiB before and 0.646 GiB after its blocked check, below both safety floors. The runner logged one blocked EM-01 A attempt, sent zero `/api/chat` requests, confirmed no model remained loaded, and stopped. A follow-up reading was 0.646 GiB. This report contains no model accuracy, confidence, Brier, transition, inference, or pilot runtime result.
+**Status: no pilot responses collected as of the latest implementation review.** The conditional pilot has a mandatory six-request preflight. The preceding snapshot read 0.672 GiB; at preflight entry the runner measured 0.648 GiB before and 0.646 GiB after its blocked check, below both safety floors. The runner logged one blocked EM-01 A attempt, sent zero `/api/chat` requests, confirmed no model remained loaded, and stopped. The latest continuation check measured 1.160 GiB, still below the 1.25 GiB request-start floor; no request was sent. This report contains no model accuracy, confidence, Brier, transition, inference, or pilot runtime result.
 
 The blocked preflight record is in `results/preflight/` and excluded here. The six actual preflight requests have not run. Pilot results will be computed only from `results/pilot/raw_responses.jsonl` and `results/pilot/processed_results.jsonl`, preserving failed attempts and unmatched storage records.
 

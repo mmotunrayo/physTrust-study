@@ -1,6 +1,6 @@
 # Final-study feasibility criteria and recommendation
 
-**Status:** criteria applied to the conditional pilot. No pilot results are available yet, and the first current RAM check was below the preflight floor; model-specific feasibility is therefore not yet measured. These predeclared criteria are applied equally to both models.
+**Status:** criteria applied to the conditional pilot. No pilot results are available yet, and the latest available-RAM check was 1.160 GiB, below the preflight start floor; model-specific feasibility is therefore not yet measured. These predeclared criteria are applied equally to both models.
 
 ## Decision criteria
 
@@ -19,7 +19,7 @@ These are workflow screens, not statistical standards. Results from 10 clusters 
 
 Apply the same criteria to Qwen3 and SmolLM2. Retain both only if each independently meets the operational, primary-confidence, and outcome-variation criteria. If one model meets them and the other does not, use one only after reframing as a focused case study and revising the protocol. If both fail on confidence/outcome variation, revise the research question toward final-answer accuracy, format and wording/numerical robustness. If hardware/runtime fails, reduce scope or defer collection. Consider another model only after separate approval and a separate hardware check. Never select a model because its findings are favorable.
 
-**Current recommendation before the approved preflight:** D, reduce or defer the experimental scope until the 1.25 GiB request-start gate can be met consistently. This is a hardware-readiness recommendation, not a model comparison. Neither model can yet be retained or selected on pilot evidence. Reassess after the preflight and conditional pilot if those gates pass.
+**Current recommendation before the approved preflight:** D, reduce or defer the experimental scope until the 1.25 GiB request-start gate can be met consistently. A practical route is to free memory from nonessential applications and recheck, or use an available higher-memory computer with the same frozen models and environment after separate setup validation; keep the thresholds unchanged. This is a hardware-readiness recommendation, not a model comparison. Neither model can yet be retained or selected on pilot evidence. Reassess after the preflight and conditional pilot if those gates pass.
 
 ## Runtime estimate status
 

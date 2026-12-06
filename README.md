@@ -9,7 +9,7 @@ This repository is the setup workspace for a small, exploratory study of answer 
 - Python 3.14.4 virtual environment and all `requirements.txt` dependencies are installed and verified.
 - The expanded standard-library test suite passes: 27 tests. Pilot notebook code cells run directly; Jupyter kernel startup is blocked by a Windows ACL error when securing its connection file.
 - Ollama 0.40.21 is installed and its local API responds. Qwen3 0.6B and SmolLM2 360M were each run once with a short context; see the feasibility report for measurements and limits.
-- A six-request preflight is conditionally approved (EM-01, MEC-02, MOD-02 A for each model). Preflight entry measured 0.648 GiB (0.646 GiB after the check), below the start and stop thresholds. One attempt was recorded as blocked, zero requests were sent, and the run stopped. Do not resume until memory pressure clears; recheck before each request.
+- A six-request preflight is conditionally approved (EM-01, MEC-02, MOD-02 A for each model). The earlier attempt was blocked at 0.648 GiB. The latest continuation check was 1.160 GiB, still below the 1.25 GiB start threshold; zero requests were sent. Recheck before each request and do not lower the gate.
 - `environment.freeze.txt` records the installed Python package versions without replacing `requirements.txt`.
 - Research planning source documents are preserved at the repository root.
 
